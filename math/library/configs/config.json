@@ -1,0 +1,68 @@
+{
+    "workingName": "West Memphis Slots",
+    "frontendConfig": {
+        "file": "fe_config.json",
+        "sha256": "81c0bd810edf113d6a6a899174cf33f47bc16221ceb2d6ff43eb8f9d225c9d70"
+    },
+    "gameID": "west_memphis_slots",
+    "rtp": 96.0,
+    "betDenomination": 1000,
+    "minDenomination": 10,
+    "providerNumber": 1001,
+    "standardForceFile": {
+        "file": "force.json",
+        "sha256": "0791ba3ed70f2bdd66a5df0a90463c2167c7037e3d0811f3db4c451ba996c23d"
+    },
+    "bookShelfConfig": [
+        {
+            "name": "base",
+            "tables": [
+                {
+                    "file": "lookUpTable_base_0.csv",
+                    "sha256": "95d3c5f24ac1b8db025356c0b3dd8610f1fa2d8480f3ebccc12996f2f53e41ed"
+                }
+            ],
+            "cost": 1.0,
+            "rtp": 0.96,
+            "std": 325.66,
+            "bookLength": 10000,
+            "feature": true,
+            "autoEndRoundDisabled": false,
+            "buyBonus": false,
+            "maxWin": 5000,
+            "booksFile": {
+                "file": "books_base.jsonl.zst",
+                "sha256": "3796404c0274b02889c0c8c6225667edb09a88749c9aa74fb298fbfe8905dc3e"
+            },
+            "forceFile": {
+                "file": "force_record_base.json",
+                "sha256": "8218eeed86c3d103cae91243c14416b0b9de43308be4f07e0c370055966bd6a5"
+            }
+        },
+        {
+            "name": "bonus",
+            "tables": [
+                {
+                    "file": "lookUpTable_bonus_0.csv",
+                    "sha256": "946d79a96a462bf5427f95681e156a33fa61c8afb720d9a7d31f0a7b6c7249ca"
+                }
+            ],
+            "cost": 100.0,
+            "rtp": 0.96,
+            "std": 7.44,
+            "bookLength": 10000,
+            "feature": false,
+            "autoEndRoundDisabled": false,
+            "buyBonus": true,
+            "maxWin": 5000,
+            "booksFile": {
+                "file": "books_bonus.jsonl.zst",
+                "sha256": "bd201d168cfa96f8c89ec6fb507db79c9c5ad9459a8850c32eef5c23d9624f1a"
+            },
+            "forceFile": {
+                "file": "force_record_bonus.json",
+                "sha256": "8a828453bf369574ed4cfa89fcd81b6a906d66bb00394ed4ffb6ac557ecba03a"
+            }
+        }
+    ]
+}

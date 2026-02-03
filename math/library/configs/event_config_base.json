@@ -1,0 +1,198 @@
+{
+    "reveal": {
+        "type": "reveal",
+        "board": [
+            [
+                {
+                    "name": "LS"
+                },
+                {
+                    "name": "H"
+                },
+                {
+                    "name": "B"
+                },
+                {
+                    "name": "LS"
+                },
+                {
+                    "name": "H"
+                }
+            ],
+            [
+                {
+                    "name": "C"
+                },
+                {
+                    "name": "H"
+                },
+                {
+                    "name": "SC"
+                },
+                {
+                    "name": "CH"
+                },
+                {
+                    "name": "SH"
+                }
+            ],
+            [
+                {
+                    "name": "B"
+                },
+                {
+                    "name": "B"
+                },
+                {
+                    "name": "B"
+                },
+                {
+                    "name": "H"
+                },
+                {
+                    "name": "MB"
+                }
+            ],
+            [
+                {
+                    "name": "C"
+                },
+                {
+                    "name": "B"
+                },
+                {
+                    "name": "CH"
+                },
+                {
+                    "name": "H"
+                },
+                {
+                    "name": "MB"
+                }
+            ],
+            [
+                {
+                    "name": "SS"
+                },
+                {
+                    "name": "SS"
+                },
+                {
+                    "name": "CH"
+                },
+                {
+                    "name": "SH"
+                },
+                {
+                    "name": "C"
+                }
+            ]
+        ],
+        "paddingPositions": [
+            131,
+            13,
+            182,
+            169,
+            68
+        ],
+        "gameType": "basegame",
+        "anticipation": [
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    "winInfo": {
+        "type": "winInfo",
+        "totalWin": 500,
+        "wins": [
+            {
+                "symbol": "H",
+                "kind": 3,
+                "win": 500,
+                "positions": [
+                    {
+                        "reel": 0,
+                        "row": 1
+                    },
+                    {
+                        "reel": 1,
+                        "row": 1
+                    },
+                    {
+                        "reel": 2,
+                        "row": 3
+                    }
+                ],
+                "meta": {
+                    "lineIndex": 18,
+                    "multiplier": 1,
+                    "winWithoutMult": 500,
+                    "globalMult": 1,
+                    "lineMultiplier": 1
+                }
+            }
+        ]
+    },
+    "setWin": {
+        "type": "setWin",
+        "amount": 500,
+        "winLevel": 5
+    },
+    "setTotalWin": {
+        "type": "setTotalWin",
+        "amount": 500
+    },
+    "finalWin": {
+        "type": "finalWin",
+        "amount": 500
+    },
+    "freeSpinTrigger": {
+        "type": "freeSpinTrigger",
+        "totalFs": 10,
+        "positions": [
+            {
+                "reel": 0,
+                "row": 2
+            },
+            {
+                "reel": 2,
+                "row": 1
+            },
+            {
+                "reel": 4,
+                "row": 3
+            }
+        ]
+    },
+    "updateFreeSpin": {
+        "type": "updateFreeSpin",
+        "amount": 0,
+        "total": 10
+    },
+    "freeSpinEnd": {
+        "type": "freeSpinEnd",
+        "amount": 44000,
+        "winLevel": 7
+    },
+    "freeSpinRetrigger": {
+        "type": "freeSpinRetrigger",
+        "totalFs": 20,
+        "positions": [
+            {
+                "reel": 2,
+                "row": 1
+            },
+            {
+                "reel": 3,
+                "row": 3
+            }
+        ]
+    },
+    "wincap": {
+        "type": "wincap",
+        "amount": 500000
+    }
+}
