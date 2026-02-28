@@ -1,0 +1,38 @@
+WEST MEMPHIS SLOTS - ASSET GENERATION CHECKLIST
+================================================
+
+SYMBOLS (13) - All 512x512px PNG, transparent background
+---------------------------------------------------------
+High-Paying:
+[ ] Six_Shooter.png - Revolver pistol
+[ ] Marshall_Badge.png - Sheriff star badge
+[ ] Cowboy_Hat.png - Brown cowboy hat
+[ ] Lasso.png - Coiled rope
+[ ] Stage_Coach.png - Wooden wagon
+
+Low-Paying:
+[ ] Horse.png - Brown/white stallion
+[ ] Buffalo.png - American bison
+[ ] Cow.png - Black/white cattle
+[ ] Sheep.png - White fluffy sheep
+[ ] Boots.png - Cowboy boots with spurs
+
+Special:
+[ ] Wolf.png - WILD (gray wolf, dramatic) ⭐ MOST IMPORTANT
+[ ] Shotgun.png - SCATTER (double barrel) ⭐ IMPORTANT
+[ ] Bonus.png - Gold coin (optional)
+
+BACKGROUNDS (2) - 1920x1080px PNG/JPG
+--------------------------------------
+[ ] base_game_background.png - Western town, golden hour
+[ ] free_spins_background.png - Same town, dramatic sunset
+
+LOGO (1) - 1000x300px PNG, transparent background
+--------------------------------------------------
+[ ] west_memphis_slots_logo.png - "WEST MEMPHIS SLOTS" western text
+
+TOTAL: ___ / 16 Complete
+
+Full prompts available in: assets/AI_PROMPTS.md
+Generation guide: assets/GENERATION_GUIDE.md
+Upload to: https://github.com/pbmax4423capstone/WestMemphisSlots
